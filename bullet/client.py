@@ -100,11 +100,7 @@ class myInput:
             elif i == ARROW_LEFT_KEY:
                 self.moveCursor(self.pos - 1)
             else:
-                if self.password:
-                    if c != ' ':
-                        self.insertChar(c)
-                else:
-                    self.insertChar(c)
+                self.insertChar(c)
 
 @keyhandler.init
 class Bullet:
